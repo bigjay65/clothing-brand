@@ -1,0 +1,90 @@
+<!-- <body class="bg-neutral-50 text-gray-900">
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-4 bg-white shadow">
+    <h1 class="text-2xl font-bold tracking-wide">YourBrand</h1>
+    <a href="#order" class="bg-black text-white px-5 py-2 rounded hover:bg-gray-800">
+      Order Now
+    </a>
+  </nav>
+
+  <!-- Hero -->
+  <section class="text-center py-20 bg-[url('https://images.unsplash.com/photo-1520975922071-45c6b39c9b04')] bg-cover bg-center text-white">
+    <div class="bg-black/60 py-16 px-6">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Luxury. Style. Confidence.</h2>
+      <p class="text-lg max-w-xl mx-auto">
+        Custom fashion designs made to elevate your presence.
+      </p>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="py-16 px-8">
+    <h3 class="text-3xl font-semibold text-center mb-12">Our Designs</h3>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Product Card -->
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1520975698519-59c6e32c3f2b" class="rounded-t-lg h-80 w-full object-cover">
+        <div class="p-5">
+          <h4 class="text-xl font-semibold">Elegant Gown</h4>
+          <p class="text-gray-600 mb-3">$250</p>
+          <button onclick="addToOrder('Elegant Gown - $250')" class="w-full bg-black text-white py-2 rounded hover:bg-gray-800">
+            Add to Order
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1521334884684-d80222895322" class="rounded-t-lg h-80 w-full object-cover">
+        <div class="p-5">
+          <h4 class="text-xl font-semibold">Modern Suit</h4>
+          <p class="text-gray-600 mb-3">$320</p>
+          <button onclick="addToOrder('Modern Suit - $320')" class="w-full bg-black text-white py-2 rounded hover:bg-gray-800">
+            Add to Order
+          </button>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-lg shadow hover:shadow-lg transition">
+        <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475" class="rounded-t-lg h-80 w-full object-cover">
+        <div class="p-5">
+          <h4 class="text-xl font-semibold">Casual Wear</h4>
+          <p class="text-gray-600 mb-3">$150</p>
+          <button onclick="addToOrder('Casual Wear - $150')" class="w-full bg-black text-white py-2 rounded hover:bg-gray-800">
+            Add to Order
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section id="order" class="bg-white py-16 px-8">
+    <h3 class="text-3xl font-semibold text-center mb-8">Place Your Order</h3>
+
+    <div class="max-w-xl mx-auto">
+      <form class="space-y-4">
+        <input type="text" placeholder="Full Name" class="w-full border p-3 rounded" required>
+        <input type="email" placeholder="Email Address" class="w-full border p-3 rounded" required>
+        <textarea id="orderItems" placeholder="Selected Items" class="w-full border p-3 rounded h-32" required></textarea>
+        <button class="w-full bg-black text-white py-3 rounded hover:bg-gray-800">
+          Submit Order
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-600">
+    © 2026 YourBrand. All rights reserved.
+  </footer>
+
+  <!-- Simple JS -->
+  <script>
+    function addToOrder(item) {
+      const textarea = document.getElementById('orderItems');
+      textarea.value += textarea.value ? `, ${item}` : item;
+    }
